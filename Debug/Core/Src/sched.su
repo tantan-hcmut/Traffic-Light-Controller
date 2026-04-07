@@ -1,0 +1,11 @@
+../Core/Src/sched.c:11:20:SCH_EnterCritical	4	static,ignoring_inline_asm
+../Core/Src/sched.c:12:20:SCH_ExitCritical	4	static,ignoring_inline_asm
+../Core/Src/sched.c:16:16:addNode	32	static
+../Core/Src/sched.c:29:13:SCH_Delete_All_Tasks	24	static
+../Core/Src/sched.c:48:6:SCH_Init	8	static
+../Core/Src/sched.c:63:10:SCH_Add_Task	48	static
+../Core/Src/sched.c:112:9:SCH_Delete_Task	32	static
+../Core/Src/sched.c:141:6:SCH_Update	4	static
+../Core/Src/sched.c:150:6:SCH_Dispatch_Tasks	24	static
+../Core/Src/sched.c:166:6:SCH_Go_To_Sleep	8	static
+../Core/Src/sched.c:170:10:SCH_Get_Time	4	static

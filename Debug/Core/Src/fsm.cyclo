@@ -1,0 +1,8 @@
+../Core/Src/fsm.c:24:6:fsm_init	1
+../Core/Src/fsm.c:32:13:load_config_to_temp	1
+../Core/Src/fsm.c:41:16:check_saved_balance	1
+../Core/Src/fsm.c:48:6:fsm_lcd_update	11
+../Core/Src/fsm.c:119:6:fsm_button_scan	26
+../Core/Src/fsm.c:210:6:fsm_countdown_update	10
+../Core/Src/fsm.c:261:6:fsm_flash_update	5
+../Core/Src/fsm.c:276:6:fsm_run	3
